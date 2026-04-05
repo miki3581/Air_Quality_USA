@@ -1,0 +1,13 @@
+name: Air_Quality_USA
+title: Air_Quality_USA
+username: miki35811
+account: miki35811
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16454633
+bundleId: 11463313
+url: https://miki35811.shinyapps.io/Air_Quality_USA/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: Analiza jakości powietrza dla USA.pptx

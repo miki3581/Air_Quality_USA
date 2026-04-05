@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+
+.Rproj.user/
+
+*.csv
+Air_Quality_Data_with_state.csv
+
+models/
+*.rds
+
+.DS_Store
